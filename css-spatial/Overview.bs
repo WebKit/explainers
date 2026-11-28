@@ -148,7 +148,7 @@ Spatial Contexts and the Spatial Layout Model</h3>
 
 	A <dfn>spatial context</dfn> contains 3-dimensional layout,
 	establishing a coordinate system in all three axes
-	as well [=3D rendering context=] for its content.
+	as well as a [=3D rendering context=] for its content.
 	It defines:
 
 	* a <dfn>containing volume</dfn>,
